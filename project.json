@@ -1,0 +1,16 @@
+{
+  "name": "L9《校招专场》",
+  "description": "",
+  "version": "0.0.1",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/89ffb262/seriTm5dKUHD7pC0trdMr.jpg"
+}
